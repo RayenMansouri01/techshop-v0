@@ -74,12 +74,12 @@ export default function Footer() {
 
               <div className="flex items-center gap-3">
                 <Mail size={18} className="text-blue-400" />
-                <span>contact@techshop.example</span>
+                <span>rayen.mansouri@issatm.ucar.tn</span>
               </div>
 
               <div className="flex items-center gap-3">
                 <Phone size={18} className="text-blue-400" />
-                <span>+216 XX XXX XXX</span>
+                <span>+216 92 794 644 </span>
               </div>
 
               <div className="flex items-center gap-3">

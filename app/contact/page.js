@@ -190,7 +190,7 @@ export default function Contact() {
                   </h3>
 
                   <p className="text-gray-500 mt-1 break-all">
-                    contact@techshop.example
+                    rayen.mansouri@issatm.ucar.tn
                   </p>
 
                 </div>
@@ -213,7 +213,7 @@ export default function Contact() {
                   </h3>
 
                   <p className="text-gray-500 mt-1">
-                    +216 XX XXX XXX
+                    +216 92 794 644
                   </p>
 
                 </div>
